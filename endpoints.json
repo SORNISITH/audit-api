@@ -1,0 +1,4 @@
+[
+  {"method": "GET", "path": "/api/audit/me", "label": "My history", "description": "Needs login.", "expect_status": 401, "expect_body": "\"authenticated\":false"},
+  {"method": "GET", "path": "/api/audit", "label": "All events", "description": "Needs login and Admin.", "expect_status": 401, "expect_body": "\"authenticated\":false"}
+]
