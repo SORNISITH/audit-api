@@ -1,5 +1,7 @@
 # audit-api: Who did what, and when
 
+**[Example](https://sornisith.github.io/example/audit-api)**
+
 Saves logins and changes in your app, with user, address and browser. Users see their own history, admins see everyone. Works with SQLite, PostgreSQL and MySQL.
 
 ## Configuration
